@@ -1,0 +1,22 @@
+.new-year-nav { margin: 0 0 16px; }
+.new-year-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 14px;
+}
+.new-year-sections .info-card { margin: 0; }
+.new-year-case {
+  border: 1px solid var(--b2);
+  border-radius: var(--r-md);
+  background: var(--card2);
+}
+.new-year-case summary {
+  padding: 14px 18px;
+  color: var(--accent2);
+  font-weight: 600;
+  cursor: pointer;
+}
+.new-year-case summary:hover { background: var(--glow); }
+.new-year-case > div { padding: 0 18px 14px; }
+.new-year-case ul { margin-bottom: 0; }
+.new-year-case + .new-year-case { margin-top: 10px; }
