@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#0b0b0d">
 <link rel="stylesheet" href="/styles/glass-site.css?v=20261110-landscape-warm">
-<link rel="stylesheet" href="/styles/home-glass.css?v=20261111-section-heads">
+<link rel="stylesheet" href="/styles/home-glass.css?v=20261204-launcher">
 </head>
 <body class="site-glass home-glass">
 
@@ -39,7 +39,31 @@
       </div>
     </div>
   </header>
-<div class="home-search" id="site-search-slot"></div><nav class="glass-jump" aria-label="Разделы вики"><a href="#knowledge">Основные разделы</a><a href="#mechanics">Механики</a><a href="#resources">Хозяйство и добыча</a><a href="#collections">Коллекции</a></nav></div><section class="home-featured">
+<div class="home-search" id="site-search-slot"></div><nav class="glass-jump" aria-label="Разделы вики"><a href="#knowledge">Основные разделы</a><a href="#mechanics">Механики</a><a href="#resources">Хозяйство и добыча</a><a href="#collections">Коллекции</a></nav></div>
+  <!-- Временно отключены локальная кнопка Хэллоуина и новогодний баннер.
+  <script>
+    if (["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)) {
+      const archive = "/local-preview/halloween.htm";
+      fetch(archive, { method: "HEAD" }).then(response => {
+        if (!response.ok) return;
+        const link = document.createElement("a");
+        link.href = archive;
+        link.textContent = "Посмотреть Хэллоуин";
+        document.querySelector(".glass-jump").append(link);
+      }).catch(() => {});
+    }
+  </script>
+  <a class="new-year-banner" href="/new-year/" aria-labelledby="new-year-title">
+    <div>
+      <h2 id="new-year-title">Новогодний ивент 2027</h2>
+      <p class="new-year-banner__dates">Ориентировочно с <time datetime="2026-12-11">11 декабря</time> · 45 дней</p>
+      <p>Тематический боевой пропуск, кейсы, квесты, новогодний данж и отдельная коллекция.</p>
+      <span class="home-banner-action">Подробнее об ивенте <span aria-hidden="true">→</span></span>
+    </div>
+    <img src="/images/sets/attach/ng_ball.png" width="250" height="250" alt="">
+  </a>
+  -->
+  <section class="home-featured">
     <a class="home-hero-tile tile tile--connect tile--bottom-art" href="connect/index.html">
       <div class="home-hero-tile__copy">
 
@@ -89,11 +113,14 @@
       <img loading="lazy" decoding="async" src="/images/items/4zv.png" alt="Часто задаваемые вопросы">
     </a>
   </section>
-  <aside class="launcher-teaser" aria-labelledby="launcher-title">
-    <div class="launcher-teaser__copy"><span class="launcher-teaser__status"><span aria-hidden="true">⚠</span> В разработке</span><h2 id="launcher-title">Лаунчер YourWorld</h2><p>Работа кипит. Готовим лаунчер к запуску.</p><span class="launcher-teaser__soon">Скоро на этой странице</span></div>
-    <img class="launcher-teaser__art" src="/images/launcher-workshop.svg" alt="" aria-hidden="true">
-    <div class="launcher-tape" aria-hidden="true"><span>WARNING · ИДЁТ РАЗРАБОТКА</span><span>WARNING · ИДЁТ РАЗРАБОТКА</span><span>WARNING · ИДЁТ РАЗРАБОТКА</span><span>WARNING · ИДЁТ РАЗРАБОТКА</span></div>
-  </aside>
+  <a class="launcher-teaser" href="/launcher/" aria-labelledby="launcher-title">
+    <div class="launcher-teaser__copy">
+      <h2 id="launcher-title">Лаунчер <span>YourWorld</span></h2>
+      <p>Выберите сервер, проверьте моды и запустите DayZ.</p>
+      <span class="home-banner-action">Скачать и настроить <span aria-hidden="true">→</span></span>
+    </div>
+    <img class="launcher-teaser__art" src="/images/launcher-survivors.webp" width="1774" height="887" alt="" decoding="async">
+  </a>
 
 
   <!-- Глобальный поиск (Pagefind) монтируется сюда через site.js -->

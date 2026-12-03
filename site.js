@@ -123,6 +123,10 @@
       }
     }
 
+    if (path === "/launcher" || path === "/launcher/index.html") {
+      crumbs.push({ title: "Подключение", href: "/connect/" }, { title: currentTitle });
+    }
+
     if (path.startsWith("/connect")) {
       if (isConnectIndex) {
         crumbs.push({ title: "Как зайти на сервер" });
