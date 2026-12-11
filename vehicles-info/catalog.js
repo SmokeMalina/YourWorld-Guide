@@ -39,7 +39,7 @@
           ${m.gallery.length>1?`<button class="transport-prev" data-step="-1" aria-label="Предыдущая расцветка">${arrow(-1)}</button><button class="transport-next" data-step="1" aria-label="Следующая расцветка">${arrow(1)}</button><span class="transport-colors">Расцветка <span data-counter>${i+1} / ${m.gallery.length}</span></span>`:''}
         </div>
         <dl class="transport-stats"><div><dt>Вместимость</dt><dd>${escape(m.slots||'Не указана')}</dd></div><div><dt>Макс. скорость</dt><dd>${escape(m.speed||'Не указана')}</dd></div></dl>
-        ${(m.attachments||[]).length?`<div class="transport-attachments"><h4>Attach-монты</h4><ul>${m.attachments.map(item=>`<li>${escape(item)}</li>`).join('')}</ul></div>`:''}
+        ${(m.attachments||[]).length?`<div class="transport-attachments"><h4>Аттачменты</h4><ul>${m.attachments.map(item=>`<li>${escape(item)}</li>`).join('')}</ul></div>`:''}
         ${m.note?`<p class="transport-note">${escape(m.note)}</p>`:''}
       </article>`;
     }).join('');

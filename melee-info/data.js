@@ -53,6 +53,71 @@ window.meleeGuideData = {
   ],
   "meleeItems": [
     {
+      "id": "new_year_katana",
+      "key": "new_year_katana",
+      "title": "Новогодняя катана",
+      "category": "battle_pass",
+      "skinningSpeed": "3 секунды",
+      "damagePrimary": "20 000",
+      "damagePrimaryLabel": "Урон",
+      "note": "Подходит для разделки мутантов.",
+      "search": "новогоднее оружие катана новый год 2027 обычная версия"
+    },
+    {
+      "id": "new_year_katana_upgraded",
+      "craftRecipe": "/craft/categories/knife.html#new-year-weapons",
+      "key": "new_year_katana_upgraded",
+      "title": "Новогодняя катана (улучшенная)",
+      "category": "battle_pass",
+      "skinningSpeed": "1 секунда",
+      "damagePrimary": "40 000",
+      "damagePrimaryLabel": "Урон",
+      "note": "Подходит для разделки мутантов.",
+      "search": "новогоднее оружие катана новый год 2027 улучшенная версия"
+    },
+    {
+      "id": "new_year_candy_cane",
+      "key": "new_year_candy_cane",
+      "title": "Новогодний леденец",
+      "category": "battle_pass",
+      "damagePrimary": "20 000",
+      "damagePrimaryLabel": "Урон",
+      "note": "Ударное оружие. Разделка мутантов недоступна.",
+      "search": "новогоднее оружие трость леденец новый год 2027 обычная версия"
+    },
+    {
+      "id": "new_year_candy_cane_upgraded",
+      "craftRecipe": "/craft/categories/knife.html#new-year-weapons",
+      "key": "new_year_candy_cane_upgraded",
+      "title": "Новогодний леденец (улучшенный)",
+      "category": "battle_pass",
+      "damagePrimary": "40 000",
+      "damagePrimaryLabel": "Урон",
+      "note": "Ударное оружие. Разделка мутантов недоступна.",
+      "search": "новогоднее оружие трость леденец новый год 2027 улучшенная версия"
+    },
+    {
+      "id": "new_year_baseball_bat",
+      "key": "new_year_baseball_bat",
+      "title": "Новогодняя бита",
+      "category": "battle_pass",
+      "damagePrimary": "20 000",
+      "damagePrimaryLabel": "Урон",
+      "note": "Ударное оружие. Разделка мутантов недоступна.",
+      "search": "новогоднее оружие праздничная бита новый год 2027 обычная версия"
+    },
+    {
+      "id": "new_year_baseball_bat_upgraded",
+      "craftRecipe": "/craft/knife/new_year_bat.html",
+      "key": "new_year_baseball_bat_upgraded",
+      "title": "Новогодняя бита (улучшенная)",
+      "category": "battle_pass",
+      "damagePrimary": "40 000",
+      "damagePrimaryLabel": "Урон",
+      "note": "Ударное оружие. Разделка мутантов недоступна.",
+      "search": "новогоднее оружие праздничная бита новый год 2027 улучшенная версия"
+    },
+    {
       "id": "breaker_knife",
       "key": "breaker_knife",
       "title": "Нож Раздиратель",
@@ -966,6 +1031,30 @@ window.meleeGuideData = {
     }
   ],
   "meleeLibrary": {
+    "new_year_katana": [
+      "/images/xmas/melee/ng_katana_1.png",
+      "/images/xmas/melee/ng_katana_2.png"
+    ],
+    "new_year_katana_upgraded": [
+      "/images/xmas/melee/ng_katana_1.png",
+      "/images/xmas/melee/ng_katana_2.png"
+    ],
+    "new_year_candy_cane": [
+      "/images/xmas/melee/ng_candy_1.png",
+      "/images/xmas/melee/ng_candy_2.png",
+      "/images/xmas/melee/ng_candy_3.png"
+    ],
+    "new_year_candy_cane_upgraded": [
+      "/images/xmas/melee/ng_candy_1.png",
+      "/images/xmas/melee/ng_candy_2.png",
+      "/images/xmas/melee/ng_candy_3.png"
+    ],
+    "new_year_baseball_bat": [
+      "/images/xmas/melee/ng_baseballbait.png"
+    ],
+    "new_year_baseball_bat_upgraded": [
+      "/images/xmas/melee/ng_baseballbait.png"
+    ],
     "ancient_knife": [
       "/images/melee/ancient_knife_1.png",
       "/images/melee/ancient_knife_2.png",

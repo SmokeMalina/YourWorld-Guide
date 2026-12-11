@@ -9,7 +9,7 @@
   <link rel="icon" href="/images/ywlogo.ico" sizes="any">
   <title>Кейсы | YourWorld Wiki</title>
   <link rel="stylesheet" href="/style.css">
-  <meta name="description" content="Гайд по кейсам на сервере YourWorld PVE: кейсы за время, долларовые кейсы и возможные награды.">
+  <meta name="description" content="Гайд по кейсам на сервере YourWorld PVE: кейсы за время, долларовые и сезонные кейсы, возможные награды.">
   <meta property="og:title" content="Кейсы YourWorld">
   <meta property="og:description" content="Информация по кейсам за время, кейсам за 100.000$ и возможным наградам на сервере YourWorld.">
   <meta property="og:image" content="https://wiki-yourworld.ru/images/cases/prev.png">
@@ -19,7 +19,7 @@
   <link rel="apple-touch-icon" href="/images/ywlogo.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0b0b0d">
-  <link rel='stylesheet' href='/styles/pages/cases.css'>
+  <link rel='stylesheet' href='/styles/pages/cases.css?v=20261208-winter-catalog'>
 <link rel="stylesheet" href="/styles/glass-site.css?v=20261110-components">
 <link rel="stylesheet" href="/styles/pages/mechanics-refresh.css?v=20261111">
 </head>
@@ -38,16 +38,20 @@
       <img class="hero-logo" src="/images/cases/prev.png" alt="Кейсы">
       <div>
         <h1>Кейсы</h1>
-        <p class="muted">Кейсы за время, долларовые кейсы и награды, которые можно получить</p>
+        <p class="muted">Виртуальные кейсы и их награды</p>
       </div>
     </div>
   </div>
 
+  <nav class="mechanics-nav" aria-label="Категории кейсов">
+    <a class="bbp-jump-link" href="#bp-weapon-cases">Кейсы боевого пропуска</a>
+    <a class="bbp-jump-link" href="#halloween-case">Хэллоуинский кейс</a>
+    <a class="bbp-jump-link" href="#new-year-cases">Новогодние кейсы</a>
+  </nav>
+
   <div class="card info-card">
     <p class="info-note">При открытии кейса награда падает в виртуальный инвентарь и может храниться там бесконечно.</p>
   </div>
-
-
 
   <section class="card info-card">
     <h2>Кейсы за время</h2>
@@ -193,6 +197,380 @@
       <article class="lootbox-entry">
         <img class="lootbox-entry__media" src="/images/melee/eclipse_scythe.png" alt="Коса затмения" data-zoomable="true" loading="lazy">
         <h3><a href="/melee-info/?item=eclipse_scythe">Коса затмения</a></h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="card info-card virtual-case-catalog" id="bp-weapon-cases" aria-labelledby="bp-weapon-cases-title">
+    <h2 id="bp-weapon-cases-title">Кейсы боевого пропуска</h2>
+    <p>В <a href="/battle-pass/#bp-shop">магазине боевого пропуска</a> можно купить один из двух оружейных кейсов за 60 YW BP Coin. Кейсы с HDD и ключом приобретаются отдельно.</p>
+    <div class="virtual-case-grid">
+      <article class="lootbox-entry virtual-case" id="bp-firearms-case">
+        <img class="lootbox-entry__media" src="/images/battlepass/yw_case_ny_weapons.png" alt="Кейс с огнестрельным оружием" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h3>Кейс с огнестрельным оружием</h3>
+          <p class="info-text">Одна из пяти моделей NY Tactical. Этот кейс также можно получить за <a id="new-year-collection-case" href="/new-year/collection/">15 новогодних шариков</a>.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="bp-firearms-case-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+      <article class="lootbox-entry virtual-case" id="bp-melee-case">
+        <img class="lootbox-entry__media" src="/images/battlepass/yw_case_hb_melee.png" alt="Кейс с холодным оружием" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h3>Кейс с холодным оружием</h3>
+          <p class="info-text">Один из пяти образцов холодного оружия серии Battle Pass.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="bp-melee-case-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+      <article class="lootbox-entry virtual-case" id="bp-hdd-case">
+        <img class="lootbox-entry__media" src="/images/battlepass/yw_case_random_hdd.png" alt="Кейс со случайным HDD" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h3>Кейс со случайным HDD</h3>
+          <p class="info-text">Один из 16 дисков для крафта. Стоимость — 20 YW BP Coin.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="bp-hdd-case-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+      <article class="lootbox-entry virtual-case" id="bp-key-case">
+        <img class="lootbox-entry__media" src="/images/battlepass/yw_case_keys_stash.png" alt="Кейс со случайным ключом" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h3>Кейс со случайным ключом</h3>
+          <p class="info-text">Один из четырёх цветных ключей от сейфов. Стоимость — 5 YW BP Coin.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="bp-key-case-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="lootbox-reward-source" id="bp-firearms-case-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/weapons/ny/gun_de.png" alt="Desert Eagle NY Tactical" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/arsenal/?series=ny&amp;weapon=0">Desert Eagle NY Tactical</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/weapons/ny/gun_bt9.png" alt="BT-9 NY Tactical" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/arsenal/?series=ny&amp;weapon=1">BT-9 NY Tactical</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/weapons/ny/gun_stm545.png" alt="STM-545 NY Tactical" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/arsenal/?series=ny&amp;weapon=2">STM-545 NY Tactical</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/weapons/ny/gun_m249.png" alt="M249 NY Tactical" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/arsenal/?series=ny&amp;weapon=3">M249 NY Tactical</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/weapons/ny/gun_dmr.png" alt="DMR M800 NY Tactical" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/arsenal/?series=ny&amp;weapon=4">DMR M800 NY Tactical</a></h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="lootbox-reward-source" id="bp-melee-case-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/melee/call_of_doom_axe.png" alt="Топор зов гибели" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/melee-info/?item=call_of_doom_axe">Топор зов гибели</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/melee/dread_scythe.png" alt="Смертоносная коса" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/melee-info/?item=dread_scythe">Смертоносная коса</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/melee/vampire_slayer_sword.png" alt="Меч убийцы вампиров" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/melee-info/?item=vampire_slayer_sword">Меч убийцы вампиров</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/melee/battle_axe_chaos.png" alt="Боевой топор хаоса" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/melee-info/?item=battle_axe_chaos">Боевой топор хаоса</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/melee/mechanical_scythe.png" alt="Механическая коса" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/melee-info/?item=mechanical_scythe">Механическая коса</a></h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="lootbox-reward-source" id="bp-hdd-case-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_case.png" alt="Диск для крафта кейсов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/cases.html">Диск для крафта кейсов</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_clothing.png" alt="Диск для крафта одежды" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/clothing.html">Диск для крафта одежды</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_conserv.png" alt="Диск для крафта консерв" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/conserv.html">Диск для крафта консерв</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_crates_barrel_chest.png" alt="Диск для крафта ящиков, бочек и сундуков" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/crates.html">Диск для крафта ящиков, бочек и сундуков</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_electronic.png" alt="Диск для крафта электроники" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/electronic.html">Диск для крафта электроники</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_items.png" alt="Диск для крафта предметов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/items.html">Диск для крафта предметов</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_knifes.png" alt="Диск для крафта ножей" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/knife.html">Диск для крафта ножей</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_mag_dark.png" alt="Диск для крафта магазинов Dark" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/mag_dark.html">Диск для крафта магазинов Dark</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_mag_bloody.png" alt="Диск для крафта магазинов Bloody" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/mag_bloody.html">Диск для крафта магазинов Bloody</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_mag_immortal.png" alt="Диск для крафта магазинов Immortal" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/mag_immortal.html">Диск для крафта магазинов Immortal</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_mag_phantom.png" alt="Диск для крафта магазинов Phantom" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/mag_phantom.html">Диск для крафта магазинов Phantom</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_medecine.png" alt="Диск для крафта медицины" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/medicine.html">Диск для крафта медицины</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_sets.png" alt="Диск для крафта сетов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/sets.html">Диск для крафта сетов</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_suppressor.png" alt="Диск для крафта глушителей" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/suppressor.html">Диск для крафта глушителей</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_weapons.png" alt="Диск для крафта оружия" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/weapons.html">Диск для крафта оружия</a></h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/categories/hdd_craft_comp.png" alt="Диск для крафта компонентов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3><a href="/craft/categories/craft_resources.html">Диск для крафта компонентов</a></h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="lootbox-reward-source" id="bp-key-case-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/items/key_blue.png" alt="Синий ключ" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Синий ключ</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/items/key_purple.png" alt="Фиолетовый ключ" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Фиолетовый ключ</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/items/key_red.png" alt="Красный ключ" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Красный ключ</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/items/key_yellow.png" alt="Жёлтый ключ" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Жёлтый ключ</h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="card info-card virtual-case-catalog winter-virtual-catalog" id="new-year-cases" aria-labelledby="new-year-cases-title">
+    <h2 id="new-year-cases-title">Новогодние виртуальные кейсы</h2>
+    <div class="virtual-case-grid winter-virtual-current">
+      <article class="lootbox-entry virtual-case" id="new-year-items-2027">
+        <img class="lootbox-entry__media" src="/images/xmas/ng_case_bp.png" alt="Кейс «Новогодние предметы 2027»" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h3>Кейс «Новогодние предметы 2027»</h3>
+          <p class="info-text">На 170-м уровне бесплатной ветки. Выпадает один из новых рюкзаков или контейнер на 1000 слотов.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="new-year-items-2027-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+      <article class="lootbox-entry virtual-case" id="new-year-melee-2027">
+        <img class="lootbox-entry__media" src="/images/xmas/ng_case_melee.png" alt="Кейс «Новогоднее оружие ближнего боя 2027»" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h3>Кейс «Новогоднее оружие ближнего боя 2027»</h3>
+          <p class="info-text">Кейс можно получить за <a href="/new-year/#quests">финальное поручение Деда Морозыча</a>. Разделывать мутантов можно катаной. Трости и бита — ударное оружие без разделки.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="new-year-melee-2027-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <h3 class="winter-virtual-subheading" id="new-year-shop-cases">Кейсы прошлых лет</h3>
+    <div class="virtual-case-grid winter-virtual-archive">
+      <article class="lootbox-entry virtual-case winter-virtual-old" id="new-year-containers-2025">
+        <img class="lootbox-entry__media" src="/images/xmas/ng_case_2025.png" alt="Кейс «Новогодние кейсы 2025»" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h4>Кейс «Новогодние кейсы 2025»</h4>
+          <p class="info-text">Один контейнер на 250, 500, 750 или 1000 слотов.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="new-year-containers-2025-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+      <article class="lootbox-entry virtual-case winter-virtual-old" id="new-year-containers-2026">
+        <img class="lootbox-entry__media" src="/images/xmas/ng_case_2026.png" alt="Кейс «Новогодние кейсы 2026»" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h4>Кейс «Новогодние кейсы 2026»</h4>
+          <p class="info-text">Один контейнер на 250, 500, 750 или 1000 слотов.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="new-year-containers-2026-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+      <article class="lootbox-entry virtual-case winter-virtual-old" id="new-year-backpacks-2025-2026">
+        <img class="lootbox-entry__media" src="/images/xmas/ng_case_backpack.png" alt="Кейс «Новогодние рюкзаки 2025–2026»" data-zoomable="true" loading="lazy" decoding="async">
+        <div class="virtual-case__copy">
+          <h4>Кейс «Новогодние рюкзаки 2025–2026»</h4>
+          <p class="info-text">Один из трёх рюкзаков на 1000 слотов.</p>
+          <div class="lootbox-entry__actions">
+            <button class="lootbox-rewards-btn" type="button" data-reward-target="new-year-backpacks-2025-2026-rewards">Возможные награды</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="virtual-case-links"><a href="/new-year/#new-year-containers">Витрина новогодних предметов</a><a href="#bp-firearms-case">Кейс за коллекцию шариков</a></p>
+  </section>
+
+  <section class="lootbox-reward-source" id="new-year-items-2027-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/backpack/backpack_4.png" alt="Новогодний рюкзак — Вариант 1" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодний рюкзак</h3>
+        <p class="info-text">Вариант 1</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/backpack/backpack_5.png" alt="Новогодний рюкзак — Вариант 2" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодний рюкзак</h3>
+        <p class="info-text">Вариант 2</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/backpack/backpack_6.png" alt="Новогодний рюкзак 2 — Вариант 1" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодний рюкзак 2</h3>
+        <p class="info-text">Вариант 1</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/backpack/backpack_7.png" alt="Новогодний рюкзак 2 — Вариант 2" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодний рюкзак 2</h3>
+        <p class="info-text">Вариант 2</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/backpack/backpack_8.png" alt="Новогодний рюкзак 2 — Вариант 3" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодний рюкзак 2</h3>
+        <p class="info-text">Вариант 3</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2027_1000.png" alt="Новогодний кейс 2027 — Контейнер на 1000 слотов" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодний кейс 2027</h3>
+        <p class="info-text">Контейнер на 1000 слотов</p>
+      </article>
+    </div>
+  </section>
+  <section class="lootbox-reward-source" id="new-year-melee-2027-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/melee/ng_katana_1.png" alt="Новогодняя катана — Синий вариант" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодняя катана</h3>
+        <p class="info-text">Синий вариант · Подходит для разделки мутантов</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/melee/ng_katana_2.png" alt="Новогодняя катана — Красный вариант" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодняя катана</h3>
+        <p class="info-text">Красный вариант · Подходит для разделки мутантов</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/melee/ng_candy_1.png" alt="Новогодняя трость — Красный вариант" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодняя трость</h3>
+        <p class="info-text">Красный вариант · Ударное оружие</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/melee/ng_candy_2.png" alt="Новогодняя трость — Жёлтый вариант" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодняя трость</h3>
+        <p class="info-text">Жёлтый вариант · Ударное оружие</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/melee/ng_candy_3.png" alt="Новогодняя трость — Синий вариант" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Новогодняя трость</h3>
+        <p class="info-text">Синий вариант · Ударное оружие</p>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/melee/ng_baseballbait.png" alt="Праздничная бита" loading="lazy" decoding="async" data-zoomable="true">
+        <h3>Праздничная бита</h3>
+        <p class="info-text">Ударное оружие</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="lootbox-reward-source" id="new-year-containers-2025-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2025_250.png" alt="Контейнер на 250 слотов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Контейнер на 250 слотов</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2025_500.png" alt="Контейнер на 500 слотов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Контейнер на 500 слотов</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2025_750.png" alt="Контейнер на 750 слотов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Контейнер на 750 слотов</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2025_1000.png" alt="Контейнер на 1000 слотов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Контейнер на 1000 слотов</h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="lootbox-reward-source" id="new-year-containers-2026-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2026_250.png" alt="Контейнер на 250 слотов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Контейнер на 250 слотов</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2026_500.png" alt="Контейнер на 500 слотов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Контейнер на 500 слотов</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2026_750.png" alt="Контейнер на 750 слотов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Контейнер на 750 слотов</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/case/case_2026_1000.png" alt="Контейнер на 1000 слотов" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Контейнер на 1000 слотов</h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="lootbox-reward-source" id="new-year-backpacks-2025-2026-rewards">
+    <div class="lootbox-showcase case-reward-grid">
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/backpack/backpack_1.png" alt="Новогодний рюкзак, вариант 1" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Новогодний рюкзак, вариант 1</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/backpack/backpack_2.png" alt="Новогодний рюкзак, вариант 2" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Новогодний рюкзак, вариант 2</h3>
+      </article>
+      <article class="lootbox-entry">
+        <img class="lootbox-entry__media" src="/images/xmas/backpack/backpack_3.png" alt="Новогодний рюкзак, вариант 3" data-zoomable="true" loading="lazy" decoding="async">
+        <h3>Новогодний рюкзак, вариант 3</h3>
       </article>
     </div>
   </section>
@@ -461,30 +839,47 @@
   const rewardsModalTitle = document.getElementById("reward-modal-title");
   const rewardsModalClose = document.getElementById("reward-modal-close");
   const rewardButtons = document.querySelectorAll("[data-reward-target]");
+  let rewardTrigger;
+  let imageTrigger;
   if (!modal || !modalImage || !closeBtn || !zoomables.length) return;
 
   function closeModal() {
+    if (!modal.classList.contains("is-open")) return;
     modal.classList.remove("is-open");
     modal.setAttribute("aria-hidden", "true");
     modalImage.src = "";
+    imageTrigger?.focus({ preventScroll: true });
   }
 
   function closeRewardsModal() {
-    if (!rewardsModal || !rewardsModalBody) return;
+    if (!rewardsModal || !rewardsModalBody || rewardsModal.hidden) return;
     rewardsModal.hidden = true;
     rewardsModal.setAttribute("aria-hidden", "true");
     rewardsModalBody.innerHTML = "";
+    rewardTrigger?.focus({ preventScroll: true });
   }
 
-  zoomables.forEach((img) => {
+  function enableZoom(img) {
     img.classList.add("zoomable-img");
-    img.addEventListener("click", () => {
+    img.tabIndex = 0;
+    img.setAttribute("role", "button");
+    img.setAttribute("aria-label", img.alt ? `Увеличить: ${img.alt}` : "Увеличить изображение");
+    function openImage() {
+      imageTrigger = img;
       modalImage.src = img.src;
       modalImage.alt = img.alt || "";
       modal.classList.add("is-open");
       modal.setAttribute("aria-hidden", "false");
+      closeBtn.focus({ preventScroll: true });
+    }
+    img.addEventListener("click", openImage);
+    img.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter" && event.key !== " ") return;
+      event.preventDefault();
+      openImage();
     });
-  });
+  }
+  zoomables.forEach(enableZoom);
 
   closeBtn.addEventListener("click", closeModal);
   modal.addEventListener("click", (e) => {
@@ -498,22 +893,16 @@
         if (!source) return;
 
         const card = button.closest(".lootbox-entry");
-        const title = card ? card.querySelector("h3, h2") : null;
+        const title = card ? card.querySelector("h2, h3, h4") : null;
         rewardsModalTitle.textContent = title ? `Награды: ${title.textContent.trim()}` : "Возможные награды";
         rewardsModalBody.innerHTML = source.innerHTML;
 
-        rewardsModalBody.querySelectorAll("img[data-zoomable='true']").forEach((img) => {
-          img.classList.add("zoomable-img");
-          img.addEventListener("click", () => {
-            modalImage.src = img.src;
-            modalImage.alt = img.alt || "";
-            modal.classList.add("is-open");
-            modal.setAttribute("aria-hidden", "false");
-          });
-        });
+        rewardsModalBody.querySelectorAll("img[data-zoomable='true']").forEach(enableZoom);
 
+        rewardTrigger = button;
         rewardsModal.hidden = false;
         rewardsModal.setAttribute("aria-hidden", "false");
+        rewardsModalClose.focus({ preventScroll: true });
       });
     });
 
@@ -524,8 +913,9 @@
   }
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeModal();
-    if (e.key === "Escape") closeRewardsModal();
+    if (e.key !== "Escape") return;
+    if (modal.classList.contains("is-open")) closeModal();
+    else closeRewardsModal();
   });
 })();
 </script>

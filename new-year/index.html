@@ -7,7 +7,7 @@
   <meta name="description" content="Новогодний ивент YourWorld PVE. Сроки, тематический боевой пропуск, праздничные кейсы, квесты, данж и коллекция.">
   <meta property="og:title" content="Новогодний ивент 2027 | YourWorld Wiki">
   <meta property="og:description" content="Боевой пропуск, кейсы, квесты, данж и коллекция новогоднего ивента YourWorld PVE.">
-  <meta property="og:image" content="https://wiki-yourworld.ru/images/sets/attach/ng_ball.png">
+  <meta property="og:image" content="https://wiki-yourworld.ru/images/xmas/new-year-2027-krampus.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://wiki-yourworld.ru/new-year/">
   <link rel="canonical" href="https://wiki-yourworld.ru/new-year/">
@@ -17,9 +17,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/styles/glass-site.css?v=20261110-components">
-  <link rel="stylesheet" href="/styles/pages/new-year.css">
+  <link rel="stylesheet" href="/styles/pages/new-year.css?v=20261210-dungeon-action">
 </head>
-<body class="site-glass">
+<body class="site-glass winter-page winter-event">
+<div class="winter-snow winter-snow--page" aria-hidden="true"></div>
 <main class="wrap">
   <div class="page-top">
     <a href="/index.html" class="back-btn" aria-label="Назад">
@@ -29,62 +30,548 @@
     </a>
   </div>
 
-  <header class="hero">
-    <div class="hero-inner">
-      <img class="hero-logo" src="/images/sets/attach/ng_ball.png" alt="">
-      <div>
-        <h1>Новогодний ивент 2027</h1>
-        <p class="muted">Планируем начать <strong><time datetime="2026-12-11">11 декабря 2026 года</time></strong>. Ориентировочная длительность ивента — <strong>45 дней</strong>.</p>
-      </div>
+  <header class="winter-cover winter-hero winter-story-hero">
+    <img class="winter-hero__art" src="/images/xmas/new-year-2027-krampus.png" width="2172" height="724" alt="" fetchpriority="high">
+    <span class="winter-snow" aria-hidden="true"></span>
+    <div class="winter-hero__copy">
+      <h1>Новогодний ивент <span class="winter-year">2027</span></h1>
+      <p class="winter-story-location">Только на Черноруси</p>
+      <dl class="winter-dates">
+        <div><dt>Старт</dt><dd><time datetime="2026-12-11">11 декабря 2026</time></dd></div>
+        <div><dt>Окончание</dt><dd><time datetime="2027-01-25">25 января 2027</time></dd></div>
+        <div><dt>Длительность</dt><dd>45 дней</dd></div>
+      </dl>
     </div>
   </header>
 
-  <nav class="bbp-jump-nav new-year-nav" aria-label="Разделы новогоднего ивента">
-    <a class="bbp-jump-link" href="#cases">Кейсы и награды</a>
-    <a class="bbp-jump-link" href="#battle-pass">Боевой пропуск</a>
-    <a class="bbp-jump-link" href="#quests">Квесты</a>
-    <a class="bbp-jump-link" href="#dungeon">Данж</a>
-    <a class="bbp-jump-link" href="/new-year/collection/">Новогодняя коллекция</a>
+  <nav class="new-year-nav" aria-label="Разделы новогоднего ивента">
+    <a href="#cases"><img src="/images/xmas/ng_case_bp.png" width="48" height="48" alt=""><span>Кейсы</span></a>
+    <a href="/new-year/collection/"><img src="/images/xmas/collection/ball_15.png" width="48" height="48" alt=""><span>Коллекция</span></a>
+    <a href="#quests"><img src="/images/xmas/ded_morozych.png" width="48" height="48" alt=""><span>Квесты</span></a>
+    <a href="#dungeon"><img src="/images/xmas/dungeon_card.png" width="48" height="48" alt=""><span>Данж</span></a>
+    <a href="#mobs"><img src="/images/xmas/mobs/ng_krampus_snowman.png" width="48" height="48" alt=""><span>Мобы</span></a>
+    <a href="#stashes"><img src="/images/xmas/letter.png" width="48" height="48" alt=""><span>Тайники</span></a>
+    <a href="#items"><img src="/images/xmas/other_loot/coocies_1.png" width="48" height="48" alt=""><span>Предметы</span></a>
   </nav>
 
-  <section class="card info-card" id="cases">
-    <h2>Новогодние кейсы и награды</h2>
-    <p>Откройте карточку кейса, чтобы посмотреть, что из него может выпасть. Список будет пополняться.</p>
-    <details class="new-year-case">
-      <summary>Кейс «Новогодние предметы 2027»</summary>
-      <div>
-        <p>При открытии вы получите один случайный предмет.</p>
-        <ul>
-          <li><strong>Новогодний рюкзак</strong> — один из пяти вариантов.</li>
-          <li><strong>Новогодний кейс 2027</strong> — кейс для хранения вещей на 1000 слотов.</li>
-        </ul>
+  <div class="winter-feature-grid winter-intro">
+    <section class="card info-card winter-reward-levels" id="cases" aria-labelledby="cases-heading">
+      <div class="winter-reward-levels__heading">
+        <h2 id="cases-heading">Награды бесплатной ветки</h2>
+        <a href="/cases/#new-year-cases">Все новогодние кейсы <span aria-hidden="true">→</span></a>
       </div>
-    </details>
-  </section>
-
-  <div class="new-year-sections">
-    <section class="card info-card" id="battle-pass">
-      <h2>Тематический боевой пропуск</h2>
-      <p>К ивенту готовим новогодний сезон. Список наград по уровням добавим ближе к старту.</p>
-      <a class="bbp-jump-link" href="/battle-pass/">Как работает боевой пропуск</a>
+      <ul class="winter-reward-levels__grid">
+        <li>
+          <a class="winter-reward-levels__tile" href="#new-year-container-250">
+            <img src="/images/xmas/case/case_2027_250.png" width="1000" height="1000" alt="" loading="lazy" decoding="async">
+            <span>Уровень 30</span>
+            <strong>Контейнер на 250 слотов</strong>
+          </a>
+        </li>
+        <li>
+          <a class="winter-reward-levels__tile" href="#new-year-container-500">
+            <img src="/images/xmas/case/case_2027_500.png" width="1000" height="1000" alt="" loading="lazy" decoding="async">
+            <span>Уровень 60</span>
+            <strong>Контейнер на 500 слотов</strong>
+          </a>
+        </li>
+        <li>
+          <a class="winter-reward-levels__tile" href="#new-year-container-750">
+            <img src="/images/xmas/case/case_2027_750.png" width="1000" height="1000" alt="" loading="lazy" decoding="async">
+            <span>Уровень 90</span>
+            <strong>Контейнер на 750 слотов</strong>
+          </a>
+        </li>
+        <li>
+          <a class="winter-reward-levels__tile winter-reward-levels__tile--case" href="/cases/#new-year-items-2027">
+            <img src="/images/xmas/ng_case_bp.png" width="1000" height="1000" alt="" loading="lazy" decoding="async">
+            <span>Уровень 170</span>
+            <strong>Виртуальный кейс</strong>
+            <small>Новый рюкзак или контейнер на 1000 слотов</small>
+          </a>
+        </li>
+      </ul>
     </section>
-    <section class="card info-card" id="quests">
-      <h2>Новогодние квесты</h2>
-      <p>Здесь появятся задания ивента, условия их прохождения и награды.</p>
-      <a class="bbp-jump-link" href="/quests/">Как пользоваться планшетом квестов</a>
+    <section class="card info-card winter-feature" aria-labelledby="winter-collection-heading">
+      <img src="/images/xmas/collection/ball_15.png" width="140" height="140" alt="Чёрный шарик с логотипом YourWorld" loading="lazy" decoding="async">
+      <div>
+        <h2 id="winter-collection-heading">Коллекция шариков</h2>
+        <p>За 15 шариков дают виртуальный кейс с огнестрельным оружием New Tactical.</p>
+        <div class="winter-overview-links"><a href="/new-year/collection/">Открыть коллекцию</a></div>
+      </div>
     </section>
-    <section class="card info-card" id="dungeon">
-      <h2>Новогодний данж</h2>
-      <p>Для ивента готовим отдельный данж. Позже расскажем, как в него попасть и какие награды можно найти внутри.</p>
-      <a class="bbp-jump-link" href="/dungeons/">Общий гайд по данжам</a>
-    </section>
-    <section class="card info-card">
-      <h2>Новогодняя коллекция</h2>
-      <p>У праздничной коллекции своя страница. Там появятся изображения и названия предметов.</p>
-      <a class="bbp-jump-link" href="/new-year/collection/">Открыть коллекцию</a>
+    <section class="card info-card winter-feature" id="battle-pass" aria-labelledby="event-battle-pass-heading">
+      <img src="/images/battlepass/bp_coin.png" width="140" height="140" alt="" loading="lazy" decoding="async">
+      <div>
+        <h2 id="event-battle-pass-heading">Боевой пропуск</h2>
+        <p>Новогодний третий сезон длится 45 дней. В пропуске 170 уровней с праздничными наградами.</p>
+        <div class="winter-overview-links"><a href="/battle-pass/">Награды и магазин сезона</a></div>
+      </div>
     </section>
   </div>
+
+  <section class="card info-card winter-catalog winter-summary" id="quests" aria-labelledby="event-quests-heading">
+    <h2 id="event-quests-heading">Задания Деда Морозыча</h2>
+    <p>Дед Морозыч выдаёт <strong>17 новогодних поручений</strong>. Начните с задания <strong>«В гости к Морозычу»</strong>. При первом прохождении поручения открываются по очереди. Взять их можно у Морозыча, а отслеживать и сдавать — через планшет квестов (<kbd>J</kbd>) в любом месте.</p>
+    <p>После сдачи <strong>15 поручений</strong> можно взять повторно через <strong>48 часов</strong>.</p>
+    <p>Среди наград — подарки с ёлочными шариками, письма с наводками на клады, карты в новогодний данж, праздничный сундук и карточка случайного долларового кейса. За финальное поручение можно получить <a href="/cases/#new-year-melee-2027">кейс «Новогоднее оружие ближнего боя 2027»</a>.</p>
+    <a href="/quests/">Планшет квестов</a>
+  </section>
+
+  <section class="card info-card winter-dungeon" id="dungeon" aria-labelledby="winter-dungeon-heading">
+    <a class="winter-image-link winter-dungeon-media" href="/images/xmas/ng_dungeon.png" data-winter-image="Новогодний данж" aria-label="Увеличить: новогодний данж">
+      <img class="winter-dungeon-photo" src="/images/xmas/ng_dungeon.png" width="1920" height="1080" alt="" decoding="async">
+    </a>
+    <div class="winter-dungeon-copy">
+      <div class="winter-dungeon-heading">
+        <h2 id="winter-dungeon-heading">Новогодний данж</h2>
+        <button class="winter-dungeon-action winter-dungeon-action--notice" id="winter-dungeon-notice-button" type="button" aria-haspopup="dialog" aria-controls="winter-dungeon-notice">
+          <span>Внимание · Читать обращение</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+      <dl class="winter-dungeon-facts">
+        <div>
+          <dt>Серверы</dt>
+          <dd>Данж с четырьмя уровнями доступен на серверах Черно 1, 2, 3 и 4.</dd>
+        </div>
+        <div>
+          <dt>Вход</dt>
+          <dd>Запишитесь через панель данжей. Телепорт находится у <a href="/p2p/">P2P-трейда</a>.</dd>
+        </div>
+        <div>
+          <dt>Запись</dt>
+          <dd>Одно прохождение в сутки на игрока суммарно по всем четырём серверам Черноруси. На каждом сервере доступно 12 записей в сутки. Расписание обновляется в 00:00 МСК.</dd>
+        </div>
+        <div>
+          <dt>Карта</dt>
+          <dd class="winter-dungeon-pass">
+            <a class="winter-image-link" href="/images/xmas/dungeon_card.png" data-winter-image="Карта новогоднего данжа" aria-label="Увеличить: карта новогоднего данжа"><img src="/images/xmas/dungeon_card.png" width="44" height="44" alt="" loading="lazy" decoding="async"></a>
+            <span>Продаётся на любом трейде. Также выпадает за события и с мобов.</span>
+          </dd>
+        </div>
+      </dl>
+      <div class="winter-guide-links">
+        <a class="winter-dungeon-action" href="/rules/#new-year-dungeon">Правила новогоднего данжа</a>
+        <a class="winter-dungeon-action" href="#dungeon-mobs">Крампус и снеговики</a>
+        <a class="winter-dungeon-action" href="/dungeons/">Гайд по данжам</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="mobs" class="card info-card winter-catalog winter-mobs" aria-labelledby="mobs-heading">
+    <h2 id="mobs-heading">Новогодние мобы</h2>
+    <p>Новогодние заражённые встречаются по всей Черноруси. Одни виды появляются на ивентах, другие на военных базах или в городах.</p>
+    <ul class="item-list winter-photo-list winter-mob-list">
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_pilot.png" data-winter-image="Летчик" aria-label="Увеличить: Летчик"><img src="/images/xmas/mobs/ng_pilot.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Летчик</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_jetpilot.png" data-winter-image="Заражённые пилоты" aria-label="Увеличить: Заражённые пилоты"><img src="/images/xmas/mobs/ng_jetpilot.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Заражённые пилоты</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_famsoldier.png" data-winter-image="Зараженая женщина-солдат" aria-label="Увеличить: Зараженая женщина-солдат"><img src="/images/xmas/mobs/ng_famsoldier.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Зараженая женщина-солдат</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_militaryman.png" data-winter-image="Труп солдата" aria-label="Увеличить: Труп солдата"><img src="/images/xmas/mobs/ng_militaryman.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Труп солдата</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_it_soldier1.png" data-winter-image="Женщина Солдат" aria-label="Увеличить: Женщина Солдат"><img src="/images/xmas/mobs/ng_it_soldier1.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Женщина Солдат</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_it_soldier2.png" data-winter-image="Инструктор" aria-label="Увеличить: Инструктор"><img src="/images/xmas/mobs/ng_it_soldier2.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Инструктор</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_comrad.png" data-winter-image="Командор" aria-label="Увеличить: Командор"><img src="/images/xmas/mobs/ng_comrad.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Командор</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_ecolog.png" data-winter-image="Инфицированный эколог" aria-label="Увеличить: Инфицированный эколог"><img src="/images/xmas/mobs/ng_ecolog.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Инфицированный эколог</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_guy.png" data-winter-image="Мертвый Парень" aria-label="Увеличить: Мертвый Парень"><img src="/images/xmas/mobs/ng_guy.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Мертвый Парень</span>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/mobs/ng_olen.png" data-winter-image="Рождественский олень" aria-label="Увеличить: Рождественский олень"><img src="/images/xmas/mobs/ng_olen.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+        <span>Рождественский олень</span>
+      </li>
+    </ul>
+
+    <section class="winter-dungeon-encounters" id="dungeon-mobs" aria-labelledby="dungeon-mobs-heading">
+      <div>
+        <h3 id="dungeon-mobs-heading">Мутанты новогоднего данжа</h3>
+        <p>Крампус и снеговики встречаются только внутри данжа.</p>
+        <p>С Крампуса может выпасть <a href="#krampus-gift">подарок Крампуса</a>.</p>
+      </div>
+      <ul class="item-list winter-photo-list winter-mob-list winter-dungeon-mobs">
+        <li class="item-row">
+          <a class="winter-image-link" href="/images/xmas/mobs/ng_krampus_snowman.png" data-winter-image="Крампус" aria-label="Увеличить: Крампус"><img src="/images/xmas/mobs/ng_krampus_snowman.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+          <span>Крампус</span>
+        </li>
+        <li class="item-row">
+          <a class="winter-image-link" href="/images/xmas/mobs/ng_snowman.png" data-winter-image="Снеговики" aria-label="Увеличить: Снеговики"><img src="/images/xmas/mobs/ng_snowman.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+          <span>Снеговики</span>
+        </li>
+      </ul>
+    </section>
+  </section>
+
+  <section id="stashes" class="card info-card winter-catalog winter-stash-section" aria-labelledby="stashes-heading">
+    <h2 id="stashes-heading">Праздничные тайники</h2>
+    <div class="winter-feature-grid winter-stash-grid">
+      <article class="card info-card winter-stash">
+        <div>
+          <h3>Тайники у большой ёлки</h3>
+          <p>Ищите тайники вокруг большой новогодней ёлки.</p>
+        </div>
+        <a class="winter-image-link winter-stash-thumb" href="/images/xmas/mobs/ng_tree.png" data-winter-image="Большая новогодняя ёлка на карте" aria-label="Увеличить: большая новогодняя ёлка на карте"><img class="winter-stash-media" src="/images/xmas/mobs/ng_tree.png" width="500" height="500" alt="" loading="lazy" decoding="async"></a>
+      </article>
+      <article class="card info-card winter-stash">
+        <div>
+          <h3>Тайное письмо</h3>
+          <p>Прочитайте письмо, чтобы получить координаты. Приезжайте на место и откопайте тайник.</p>
+        </div>
+        <div class="winter-stash-pair">
+          <a class="winter-image-link" href="/images/xmas/letter.png" data-winter-image="Тайное письмо" aria-label="Увеличить: тайное письмо"><img class="winter-stash-media" src="/images/xmas/letter.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+          <a class="winter-image-link" href="/images/xmas/letter_stash.png" data-winter-image="Тайник по письму" aria-label="Увеличить: тайник по письму"><img class="winter-stash-media" src="/images/xmas/letter_stash.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+        </div>
+      </article>
+    </div>
+    <section class="winter-stash-gallery" aria-labelledby="stash-gallery-heading">
+      <h3 id="stash-gallery-heading">Виды тайников</h3>
+      <ul class="winter-stash-examples">
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_1.png" data-winter-image="Коробка с бантом" aria-label="Увеличить: Коробка с бантом"><img src="/images/xmas/stashes/ng_stash_1.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_2.png" data-winter-image="Стопка подарков" aria-label="Увеличить: Стопка подарков"><img src="/images/xmas/stashes/ng_stash_2.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_3.png" data-winter-image="Мешок с подарками" aria-label="Увеличить: Мешок с подарками"><img src="/images/xmas/stashes/ng_stash_3.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_4.png" data-winter-image="Дед Мороз" aria-label="Увеличить: Дед Мороз"><img src="/images/xmas/stashes/ng_stash_4.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_5.png" data-winter-image="Снегурочка" aria-label="Увеличить: Снегурочка"><img src="/images/xmas/stashes/ng_stash_5.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_6.png" data-winter-image="Поезд с подарками" aria-label="Увеличить: Поезд с подарками"><img src="/images/xmas/stashes/ng_stash_6.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_7.png" data-winter-image="Снеговик" aria-label="Увеличить: Снеговик"><img src="/images/xmas/stashes/ng_stash_7.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_8.png" data-winter-image="Ёлка с подарками" aria-label="Увеличить: Ёлка с подарками"><img src="/images/xmas/stashes/ng_stash_8.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a class="winter-image-link" href="/images/xmas/stashes/ng_stash_9.png" data-winter-image="Ёлка без украшений" aria-label="Увеличить: Ёлка без украшений"><img src="/images/xmas/stashes/ng_stash_9.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a></li>
+      </ul>
+    </section>
+  </section>
+
+  <section id="items" class="card info-card winter-catalog winter-item-catalog" aria-labelledby="items-heading">
+    <h2 id="items-heading">Праздничные предметы</h2>
+    <ul class="item-list winter-guide-list">
+      <li class="item-row" id="krampus-gift">
+        <a class="winter-image-link" href="/images/xmas/krampus_gift.png" data-winter-image="Подарок Крампуса" aria-label="Увеличить: подарок Крампуса"><img src="/images/xmas/krampus_gift.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+        <div class="winter-guide-copy">
+          <h3>Подарок Крампуса</h3>
+          <p>Может выпасть с Крампуса. <strong>Открывайте голыми руками.</strong></p>
+        </div>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/lootbox_ball.png" data-winter-image="Новогодний подарок" aria-label="Увеличить: Новогодний подарок"><img src="/images/xmas/lootbox_ball.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+        <div class="winter-guide-copy">
+          <h3>Новогодний подарок</h3>
+          <p>Лутбокс с <a href="/new-year/collection/">шариками для коллекции</a>.</p>
+        </div>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/lootbox_boss.png" data-winter-image="Новогодний сундук с наградой" aria-label="Увеличить: Новогодний сундук с наградой"><img src="/images/xmas/lootbox_boss.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+        <div class="winter-guide-copy">
+          <h3>Новогодний сундук с наградой</h3>
+          <p>Может выпасть с босса.</p>
+        </div>
+      </li>
+      <li class="item-row">
+        <a class="winter-image-link" href="/images/xmas/elka.png" data-winter-image="Набор для установки ёлки" aria-label="Увеличить: Набор для установки ёлки"><img src="/images/xmas/elka.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+        <div class="winter-guide-copy">
+          <h3>Набор для установки ёлки</h3>
+          <p>Купите набор на трейде, поставьте ёлку на базе и украсьте её шариками.</p>
+        </div>
+      </li>
+    </ul>
+    <div class="winter-item-groups">
+      <section class="winter-item-group">
+        <h3>Колокольчики</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_1.png" data-winter-image="Колокольчик №1" aria-label="Увеличить: Колокольчик №1"><img src="/images/xmas/other_loot/bell_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_2.png" data-winter-image="Колокольчик №2" aria-label="Увеличить: Колокольчик №2"><img src="/images/xmas/other_loot/bell_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_3.png" data-winter-image="Колокольчик №3" aria-label="Увеличить: Колокольчик №3"><img src="/images/xmas/other_loot/bell_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_4.png" data-winter-image="Колокольчик №4" aria-label="Увеличить: Колокольчик №4"><img src="/images/xmas/other_loot/bell_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_5.png" data-winter-image="Колокольчик №5" aria-label="Увеличить: Колокольчик №5"><img src="/images/xmas/other_loot/bell_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_6.png" data-winter-image="Колокольчик №6" aria-label="Увеличить: Колокольчик №6"><img src="/images/xmas/other_loot/bell_6.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_7.png" data-winter-image="Колокольчик №7" aria-label="Увеличить: Колокольчик №7"><img src="/images/xmas/other_loot/bell_7.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_8.png" data-winter-image="Колокольчик №8" aria-label="Увеличить: Колокольчик №8"><img src="/images/xmas/other_loot/bell_8.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_9.png" data-winter-image="Колокольчик №9" aria-label="Увеличить: Колокольчик №9"><img src="/images/xmas/other_loot/bell_9.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_10.png" data-winter-image="Колокольчик №10" aria-label="Увеличить: Колокольчик №10"><img src="/images/xmas/other_loot/bell_10.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Коробки праздничных шаров</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_1.png" data-winter-image="Коробка №1" aria-label="Увеличить: Коробка №1"><img src="/images/xmas/other_loot/bell_pack_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_2.png" data-winter-image="Коробка №2" aria-label="Увеличить: Коробка №2"><img src="/images/xmas/other_loot/bell_pack_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_3.png" data-winter-image="Коробка №3" aria-label="Увеличить: Коробка №3"><img src="/images/xmas/other_loot/bell_pack_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_4.png" data-winter-image="Коробка №4" aria-label="Увеличить: Коробка №4"><img src="/images/xmas/other_loot/bell_pack_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_5.png" data-winter-image="Коробка №5" aria-label="Увеличить: Коробка №5"><img src="/images/xmas/other_loot/bell_pack_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_6.png" data-winter-image="Коробка №6" aria-label="Увеличить: Коробка №6"><img src="/images/xmas/other_loot/bell_pack_6.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_7.png" data-winter-image="Коробка №7" aria-label="Увеличить: Коробка №7"><img src="/images/xmas/other_loot/bell_pack_7.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_8.png" data-winter-image="Коробка №8" aria-label="Увеличить: Коробка №8"><img src="/images/xmas/other_loot/bell_pack_8.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_9.png" data-winter-image="Коробка №9" aria-label="Увеличить: Коробка №9"><img src="/images/xmas/other_loot/bell_pack_9.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/bell_pack_10.png" data-winter-image="Коробка №10" aria-label="Увеличить: Коробка №10"><img src="/images/xmas/other_loot/bell_pack_10.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Леденцы</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_1.png" data-winter-image="Леденцы №1" aria-label="Увеличить: Леденцы №1"><img src="/images/xmas/other_loot/candy_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_2.png" data-winter-image="Леденцы №2" aria-label="Увеличить: Леденцы №2"><img src="/images/xmas/other_loot/candy_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_3.png" data-winter-image="Леденцы №3" aria-label="Увеличить: Леденцы №3"><img src="/images/xmas/other_loot/candy_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_4.png" data-winter-image="Леденцы №4" aria-label="Увеличить: Леденцы №4"><img src="/images/xmas/other_loot/candy_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_5.png" data-winter-image="Леденцы №5" aria-label="Увеличить: Леденцы №5"><img src="/images/xmas/other_loot/candy_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_6.png" data-winter-image="Леденцы №6" aria-label="Увеличить: Леденцы №6"><img src="/images/xmas/other_loot/candy_6.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_7.png" data-winter-image="Леденцы №7" aria-label="Увеличить: Леденцы №7"><img src="/images/xmas/other_loot/candy_7.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_8.png" data-winter-image="Леденцы №8" aria-label="Увеличить: Леденцы №8"><img src="/images/xmas/other_loot/candy_8.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/candy_9.png" data-winter-image="Леденцы №9" aria-label="Увеличить: Леденцы №9"><img src="/images/xmas/other_loot/candy_9.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Имбирное печенье</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_1.png" data-winter-image="Человечек" aria-label="Увеличить: Человечек"><img src="/images/xmas/other_loot/coocies_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_2.png" data-winter-image="Олень" aria-label="Увеличить: Олень"><img src="/images/xmas/other_loot/coocies_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_3.png" data-winter-image="Трость" aria-label="Увеличить: Трость"><img src="/images/xmas/other_loot/coocies_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_4.png" data-winter-image="Носок" aria-label="Увеличить: Носок"><img src="/images/xmas/other_loot/coocies_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_5.png" data-winter-image="Санта" aria-label="Увеличить: Санта"><img src="/images/xmas/other_loot/coocies_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_6.png" data-winter-image="Ёлка" aria-label="Увеличить: Ёлка"><img src="/images/xmas/other_loot/coocies_6.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_mini_1.png" data-winter-image="Мини-печенье «Человечек»" aria-label="Увеличить: Мини-печенье «Человечек»"><img src="/images/xmas/other_loot/coocies_mini_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_mini_2.png" data-winter-image="Мини-печенье «Олень»" aria-label="Увеличить: Мини-печенье «Олень»"><img src="/images/xmas/other_loot/coocies_mini_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_mini_3.png" data-winter-image="Мини-печенье «Трость»" aria-label="Увеличить: Мини-печенье «Трость»"><img src="/images/xmas/other_loot/coocies_mini_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_mini_4.png" data-winter-image="Мини-печенье «Носок»" aria-label="Увеличить: Мини-печенье «Носок»"><img src="/images/xmas/other_loot/coocies_mini_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_mini_5.png" data-winter-image="Мини-печенье «Санта»" aria-label="Увеличить: Мини-печенье «Санта»"><img src="/images/xmas/other_loot/coocies_mini_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/coocies_mini_6.png" data-winter-image="Мини-печенье «Ёлка»" aria-label="Увеличить: Мини-печенье «Ёлка»"><img src="/images/xmas/other_loot/coocies_mini_6.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Напитки</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/champane.png" data-winter-image="Шампанское" aria-label="Увеличить: Шампанское"><img src="/images/xmas/other_loot/champane.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Рог</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/antler.png" data-winter-image="Рог" aria-label="Увеличить: рог"><img src="/images/xmas/other_loot/antler.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Кружки</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/cup_1.png" data-winter-image="Кружка №1" aria-label="Увеличить: Кружка №1"><img src="/images/xmas/other_loot/cup_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/cup_2.png" data-winter-image="Кружка №2" aria-label="Увеличить: Кружка №2"><img src="/images/xmas/other_loot/cup_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/cup_3.png" data-winter-image="Кружка №3" aria-label="Увеличить: Кружка №3"><img src="/images/xmas/other_loot/cup_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/cup_4.png" data-winter-image="Кружка №4" aria-label="Увеличить: Кружка №4"><img src="/images/xmas/other_loot/cup_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/cup_5.png" data-winter-image="Кружка №5" aria-label="Увеличить: Кружка №5"><img src="/images/xmas/other_loot/cup_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Шапки Деда Мороза</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/hat_1.png" data-winter-image="Шапка №1" aria-label="Увеличить: Шапка №1"><img src="/images/xmas/other_loot/hat_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/hat_2.png" data-winter-image="Шапка №2" aria-label="Увеличить: Шапка №2"><img src="/images/xmas/other_loot/hat_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/hat_3.png" data-winter-image="Шапка №3" aria-label="Увеличить: Шапка №3"><img src="/images/xmas/other_loot/hat_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/hat_4.png" data-winter-image="Шапка №4" aria-label="Увеличить: Шапка №4"><img src="/images/xmas/other_loot/hat_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/hat_5.png" data-winter-image="Шапка №5" aria-label="Увеличить: Шапка №5"><img src="/images/xmas/other_loot/hat_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Новогодние фонари</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/lanter_1.png" data-winter-image="Фонарь №1" aria-label="Увеличить: Фонарь №1"><img src="/images/xmas/other_loot/lanter_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/lanter_2.png" data-winter-image="Фонарь №2" aria-label="Увеличить: Фонарь №2"><img src="/images/xmas/other_loot/lanter_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/lanter_3.png" data-winter-image="Фонарь №3" aria-label="Увеличить: Фонарь №3"><img src="/images/xmas/other_loot/lanter_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/lanter_4.png" data-winter-image="Фонарь №4" aria-label="Увеличить: Фонарь №4"><img src="/images/xmas/other_loot/lanter_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/lanter_5.png" data-winter-image="Фонарь №5" aria-label="Увеличить: Фонарь №5"><img src="/images/xmas/other_loot/lanter_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Новогодние носки</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_1.png" data-winter-image="Носок №1" aria-label="Увеличить: Носок №1"><img src="/images/xmas/other_loot/ng_sock_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_2.png" data-winter-image="Носок №2" aria-label="Увеличить: Носок №2"><img src="/images/xmas/other_loot/ng_sock_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_3.png" data-winter-image="Носок №3" aria-label="Увеличить: Носок №3"><img src="/images/xmas/other_loot/ng_sock_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_4.png" data-winter-image="Носок №4" aria-label="Увеличить: Носок №4"><img src="/images/xmas/other_loot/ng_sock_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_5.png" data-winter-image="Носок №5" aria-label="Увеличить: Носок №5"><img src="/images/xmas/other_loot/ng_sock_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_6.png" data-winter-image="Носок №6" aria-label="Увеличить: Носок №6"><img src="/images/xmas/other_loot/ng_sock_6.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_7.png" data-winter-image="Носок №7" aria-label="Увеличить: Носок №7"><img src="/images/xmas/other_loot/ng_sock_7.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_8.png" data-winter-image="Носок №8" aria-label="Увеличить: Носок №8"><img src="/images/xmas/other_loot/ng_sock_8.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_9.png" data-winter-image="Носок №9" aria-label="Увеличить: Носок №9"><img src="/images/xmas/other_loot/ng_sock_9.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/ng_sock_10.png" data-winter-image="Носок №10" aria-label="Увеличить: Носок №10"><img src="/images/xmas/other_loot/ng_sock_10.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Снежинки</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/snowflake_1.png" data-winter-image="Снежинка №1" aria-label="Увеличить: Снежинка №1"><img src="/images/xmas/other_loot/snowflake_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/snowflake_2.png" data-winter-image="Снежинка №2" aria-label="Увеличить: Снежинка №2"><img src="/images/xmas/other_loot/snowflake_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/snowflake_3.png" data-winter-image="Снежинка №3" aria-label="Увеличить: Снежинка №3"><img src="/images/xmas/other_loot/snowflake_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/snowflake_4.png" data-winter-image="Снежинка №4" aria-label="Увеличить: Снежинка №4"><img src="/images/xmas/other_loot/snowflake_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/snowflake_5.png" data-winter-image="Снежинка №5" aria-label="Увеличить: Снежинка №5"><img src="/images/xmas/other_loot/snowflake_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/snowflake_6.png" data-winter-image="Снежинка №6" aria-label="Увеличить: Снежинка №6"><img src="/images/xmas/other_loot/snowflake_6.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/snowflake_7.png" data-winter-image="Снежинка №7" aria-label="Увеличить: Снежинка №7"><img src="/images/xmas/other_loot/snowflake_7.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="winter-item-group">
+        <h3>Игрушки</h3>
+        <ul class="winter-variants">
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/toy_1.png" data-winter-image="Праздничный гном" aria-label="Увеличить: Праздничный гном"><img src="/images/xmas/other_loot/toy_1.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/toy_2.png" data-winter-image="Гном с кружкой" aria-label="Увеличить: Гном с кружкой"><img src="/images/xmas/other_loot/toy_2.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/toy_3.png" data-winter-image="Гном с подарком" aria-label="Увеличить: Гном с подарком"><img src="/images/xmas/other_loot/toy_3.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/toy_4.png" data-winter-image="Фигурка Щелкунчика" aria-label="Увеличить: Фигурка Щелкунчика"><img src="/images/xmas/other_loot/toy_4.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/toy_5.png" data-winter-image="Грустный снеговик" aria-label="Увеличить: Грустный снеговик"><img src="/images/xmas/other_loot/toy_5.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/toy_6.png" data-winter-image="Мягкая ёлка" aria-label="Увеличить: Мягкая ёлка"><img src="/images/xmas/other_loot/toy_6.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a class="winter-image-link" href="/images/xmas/other_loot/toy_7.png" data-winter-image="Снеговик" aria-label="Увеличить: Снеговик"><img src="/images/xmas/other_loot/toy_7.png" width="250" height="250" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <section id="new-year-containers" class="card info-card winter-catalog winter-showcase" aria-labelledby="new-year-containers-heading">
+    <h2 id="new-year-containers-heading">Витрина новогодних предметов</h2>
+    <div class="winter-case-shelf">
+      <section class="winter-showcase-row">
+        <div class="winter-showcase-label">
+          <h3>Контейнеры 2027</h3>
+          <span>Бесплатная ветка боевого пропуска</span>
+        </div>
+        <ul class="winter-case-items">
+          <li id="new-year-container-250">
+            <a class="winter-image-link" href="/images/xmas/case/case_2027_250.png" data-winter-image="Контейнер 2027 на 250 слотов" aria-label="Увеличить: Контейнер 2027 на 250 слотов"><img src="/images/xmas/case/case_2027_250.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>250 слотов</strong>
+            <span>30-й уровень</span>
+          </li>
+          <li id="new-year-container-500">
+            <a class="winter-image-link" href="/images/xmas/case/case_2027_500.png" data-winter-image="Контейнер 2027 на 500 слотов" aria-label="Увеличить: Контейнер 2027 на 500 слотов"><img src="/images/xmas/case/case_2027_500.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>500 слотов</strong>
+            <span>60-й уровень</span>
+          </li>
+          <li id="new-year-container-750">
+            <a class="winter-image-link" href="/images/xmas/case/case_2027_750.png" data-winter-image="Контейнер 2027 на 750 слотов" aria-label="Увеличить: Контейнер 2027 на 750 слотов"><img src="/images/xmas/case/case_2027_750.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>750 слотов</strong>
+            <span>90-й уровень</span>
+          </li>
+          <li id="new-year-container-1000">
+            <a class="winter-image-link" href="/images/xmas/case/case_2027_1000.png" data-winter-image="Контейнер 2027 на 1000 слотов" aria-label="Увеличить: Контейнер 2027 на 1000 слотов"><img src="/images/xmas/case/case_2027_1000.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>1000 слотов</strong>
+            <span>Может выпасть из <a href="/cases/#new-year-items-2027">виртуального кейса за 170-й уровень</a></span>
+          </li>
+        </ul>
+      </section>
+      <section class="winter-showcase-row">
+        <div class="winter-showcase-label">
+          <h3>Контейнеры 2025</h3>
+          <a href="/cases/#new-year-containers-2025">Виртуальный кейс</a>
+        </div>
+        <ul class="winter-case-items">
+          <li>
+            <a class="winter-image-link" href="/images/xmas/case/case_2025_250.png" data-winter-image="Контейнер 2025 на 250 слотов" aria-label="Увеличить: Контейнер 2025 на 250 слотов"><img src="/images/xmas/case/case_2025_250.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>250 слотов</strong>
+          </li>
+          <li>
+            <a class="winter-image-link" href="/images/xmas/case/case_2025_500.png" data-winter-image="Контейнер 2025 на 500 слотов" aria-label="Увеличить: Контейнер 2025 на 500 слотов"><img src="/images/xmas/case/case_2025_500.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>500 слотов</strong>
+          </li>
+          <li>
+            <a class="winter-image-link" href="/images/xmas/case/case_2025_750.png" data-winter-image="Контейнер 2025 на 750 слотов" aria-label="Увеличить: Контейнер 2025 на 750 слотов"><img src="/images/xmas/case/case_2025_750.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>750 слотов</strong>
+          </li>
+          <li>
+            <a class="winter-image-link" href="/images/xmas/case/case_2025_1000.png" data-winter-image="Контейнер 2025 на 1000 слотов" aria-label="Увеличить: Контейнер 2025 на 1000 слотов"><img src="/images/xmas/case/case_2025_1000.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>1000 слотов</strong>
+          </li>
+        </ul>
+      </section>
+      <section class="winter-showcase-row">
+        <div class="winter-showcase-label">
+          <h3>Контейнеры 2026</h3>
+          <a href="/cases/#new-year-containers-2026">Виртуальный кейс</a>
+        </div>
+        <ul class="winter-case-items">
+          <li>
+            <a class="winter-image-link" href="/images/xmas/case/case_2026_250.png" data-winter-image="Контейнер 2026 на 250 слотов" aria-label="Увеличить: Контейнер 2026 на 250 слотов"><img src="/images/xmas/case/case_2026_250.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>250 слотов</strong>
+          </li>
+          <li>
+            <a class="winter-image-link" href="/images/xmas/case/case_2026_500.png" data-winter-image="Контейнер 2026 на 500 слотов" aria-label="Увеличить: Контейнер 2026 на 500 слотов"><img src="/images/xmas/case/case_2026_500.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>500 слотов</strong>
+          </li>
+          <li>
+            <a class="winter-image-link" href="/images/xmas/case/case_2026_750.png" data-winter-image="Контейнер 2026 на 750 слотов" aria-label="Увеличить: Контейнер 2026 на 750 слотов"><img src="/images/xmas/case/case_2026_750.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>750 слотов</strong>
+          </li>
+          <li>
+            <a class="winter-image-link" href="/images/xmas/case/case_2026_1000.png" data-winter-image="Контейнер 2026 на 1000 слотов" aria-label="Увеличить: Контейнер 2026 на 1000 слотов"><img src="/images/xmas/case/case_2026_1000.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>1000 слотов</strong>
+          </li>
+        </ul>
+      </section>
+      <section class="winter-showcase-row">
+        <div class="winter-showcase-label">
+          <h3>Рюкзаки 2025–2026</h3>
+          <a href="/cases/#new-year-backpacks-2025-2026">Виртуальный кейс</a>
+        </div>
+        <ul class="winter-case-items">
+          <li>
+            <a class="winter-image-link" href="/images/xmas/backpack/backpack_1.png" data-winter-image="Новогодний рюкзак 2025–2026, вариант 1" aria-label="Увеличить: Новогодний рюкзак 2025–2026, вариант 1"><img src="/images/xmas/backpack/backpack_1.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>Вариант 1</strong>
+            <span>1000 слотов</span>
+          </li>
+          <li>
+            <a class="winter-image-link" href="/images/xmas/backpack/backpack_2.png" data-winter-image="Новогодний рюкзак 2025–2026, вариант 2" aria-label="Увеличить: Новогодний рюкзак 2025–2026, вариант 2"><img src="/images/xmas/backpack/backpack_2.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>Вариант 2</strong>
+            <span>1000 слотов</span>
+          </li>
+          <li>
+            <a class="winter-image-link" href="/images/xmas/backpack/backpack_3.png" data-winter-image="Новогодний рюкзак 2025–2026, вариант 3" aria-label="Увеличить: Новогодний рюкзак 2025–2026, вариант 3"><img src="/images/xmas/backpack/backpack_3.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></a>
+            <strong>Вариант 3</strong>
+            <span>1000 слотов</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </section>
 </main>
+
+<dialog class="winter-image-dialog" id="winter-image-dialog" aria-labelledby="winter-image-caption">
+  <div class="winter-image-dialog__head">
+    <h2 id="winter-image-caption"></h2>
+    <form method="dialog">
+      <button class="bbp-jump-link" type="submit" autofocus>Закрыть</button>
+    </form>
+  </div>
+  <img class="winter-image-dialog__picture" alt="">
+</dialog>
+<dialog class="winter-dungeon-notice" id="winter-dungeon-notice" aria-labelledby="winter-dungeon-notice-title">
+  <div class="winter-image-dialog__head">
+    <h2 id="winter-dungeon-notice-title" tabindex="-1" autofocus>По поводу записи на новогодний данж</h2>
+    <form method="dialog">
+      <button class="winter-dungeon-action" type="submit">Закрыть</button>
+    </form>
+  </div>
+  <p><strong>Уважаемые игроки!</strong></p>
+  <p>Хотелось бы отдельно обратиться к вам по поводу записи на новогодний данж. Думаю, многие помнят, сколько конфликтов было в прошлом году из-за того, что отдельные компании игроков в 00:00 после обновления расписания занимали практически все доступные записи на сутки.</p>
+  <p>В этом году мы немного изменили правила посещения новогоднего данжа. Ознакомиться с ними можно в <a href="/rules/#new-year-dungeon">пункте 10 правил данжей</a>. Мы намеренно не стали вводить ограничения на количество записей для одной группы игроков с разными составами, рассчитывая на ваше понимание и взаимоуважение.</p>
+  <p>Если вы играете компанией из 5–10 человек и у вас есть возможность пройти данж вместе, постарайтесь объединиться. Не нужно ради собственной выгоды разделяться по одному человеку и занимать практически все доступные записи на сутки.</p>
+  <p>На одном сервере доступно всего <strong>12 записей в сутки</strong>. Если компания из 10 человек займёт 10 записей, на всех остальных игроков сервера останется всего 2.</p>
+  <p>Мы прекрасно понимаем, что каждому хочется получить побольше новогодних наград, но учитывайте, что остальные игроки тоже хотят поучаствовать в мероприятии. У кого-то работа, учёба, семья, и далеко не каждый может позволить себе сидеть до 00:00 в ожидании обновления записи. При этом никаких претензий к тем, кто дожидается обновления расписания и занимает удобное для себя время, у нас нет.</p>
+  <p>Очень не хотелось бы повторения прошлогодней ситуации и введения очередных ограничений, которые в конечном итоге затронут всех игроков проекта. Давайте в этот раз попробуем обойтись без дополнительных ограничений и просто по-человечески относиться друг к другу.</p>
+  <p>Если же ситуация прошлого года повторится, нам придётся пересмотреть правила записи на новогодний данж.</p>
+  <p>Всем приятной игры и побольше удачи в получении новогодних наград!</p>
+</dialog>
+<script src="/new-year/gallery.js?v=20261210-dungeon-notice" defer></script>
 
 <footer class="site-footer">
   <div class="footer-inner">

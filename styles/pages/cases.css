@@ -139,3 +139,78 @@
 .halloween-case-card__limit { margin: 0; color: #e3c9af; font-size: 14px; }
 .halloween-case-card__link { color: #ffd08a; font-size: 14px; text-underline-offset: 4px; }
 @media (max-width: 700px) { .halloween-case-card { width: 100%; } }
+
+.virtual-case-catalog, .virtual-case[id] { scroll-margin-top: 24px; }
+.virtual-case-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.page-lootbox.mechanics-refresh .virtual-case {
+  display: grid;
+  grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+  gap: 16px;
+  align-items: stretch;
+  align-content: stretch;
+  text-align: left;
+}
+.mechanics-refresh .virtual-case > .lootbox-entry__media {
+  height: auto;
+  aspect-ratio: 1;
+  align-self: center;
+}
+.virtual-case__copy { display: flex; flex-direction: column; min-width: 0; }
+.virtual-case__copy .info-text { margin: 6px 0 12px; }
+.mechanics-refresh .virtual-case .lootbox-entry__actions { justify-content: flex-start; }
+.mechanics-refresh .virtual-case .lootbox-rewards-btn { width: auto; }
+.virtual-case-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 12px 0 0; }
+.page-lootbox .winter-virtual-catalog {
+  border-color: #b94a504d;
+  background: linear-gradient(135deg, #39171970, transparent 62%), #100d0e;
+}
+.page-lootbox .winter-virtual-catalog .virtual-case {
+  border-color: #b94a5038;
+  background: #171113;
+}
+.winter-virtual-catalog .virtual-case__copy :is(h3, h4) {
+  margin: 0;
+  color: #fff0ef;
+  font-size: 17px;
+  font-weight: 600;
+}
+.winter-virtual-catalog .lootbox-rewards-btn {
+  border-color: #e7626d65;
+  background: #a00b20;
+  color: #fff;
+}
+.winter-virtual-catalog .lootbox-rewards-btn:hover {
+  border-color: #ff6268;
+  background: #c30f23;
+}
+.winter-virtual-catalog .winter-virtual-subheading {
+  margin: 20px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #b94a504d;
+}
+.winter-virtual-archive { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 12px; }
+.page-lootbox.mechanics-refresh .winter-virtual-old {
+  grid-template-columns: minmax(56px, 30%) minmax(0, 1fr);
+  gap: 10px;
+}
+.winter-virtual-old .virtual-case__copy h4 { font-size: 15px; }
+.reward-modal__body .case-reward-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  gap: 10px;
+}
+.mechanics-refresh .case-reward-grid .lootbox-entry { gap: 8px; padding: 12px; }
+.mechanics-refresh .case-reward-grid .lootbox-entry__media { height: 100px; }
+.mechanics-refresh .case-reward-grid .lootbox-entry h3 { font-size: 16px; }
+.case-reward-grid .info-text { margin: 0; }
+@media (max-width: 760px) {
+  .virtual-case-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 440px) {
+  .reward-modal__body .case-reward-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page-lootbox.mechanics-refresh .virtual-case { grid-template-columns: minmax(0, 28%) minmax(0, 1fr); gap: 10px; }
+}
