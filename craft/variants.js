@@ -1,4 +1,52 @@
 window.CRAFT_VARIANTS = {
+  "hellcat_set": [
+    "/images/sets/setbox_hellcat.png",
+    "/images/sets/setbox_hellcat_black.png",
+    "/images/sets/setbox_hellcat_red.png",
+    "/images/sets/setbox_hellcat_white.png"
+  ],
+  "hellcat_helmet": [
+    "/images/sets/hellcat_helmet.png",
+    "/images/sets/hellcat_helmet_black.png",
+    "/images/sets/hellcat_helmet_red.png",
+    "/images/sets/hellcat_helmet_white.png"
+  ],
+  "hellcat_jacket": [
+    "/images/sets/hellcat_jacket.png",
+    "/images/sets/hellcat_jacket_black.png",
+    "/images/sets/hellcat_jacket_red.png",
+    "/images/sets/hellcat_jacket_white.png"
+  ],
+  "hellcat_pants": [
+    "/images/sets/hellcat_pants.png",
+    "/images/sets/hellcat_pants_black.png",
+    "/images/sets/hellcat_pants_red.png",
+    "/images/sets/hellcat_pants_white.png"
+  ],
+  "hellcat_belt": [
+    "/images/sets/hellcat_belt.png",
+    "/images/sets/hellcat_belt_black.png",
+    "/images/sets/hellcat_belt_red.png",
+    "/images/sets/hellcat_belt_white.png"
+  ],
+  "hellcat_backpack": [
+    "/images/sets/hellcat_backpack.png",
+    "/images/sets/hellcat_backpack_black.png",
+    "/images/sets/hellcat_backpack_red.png",
+    "/images/sets/hellcat_backpack_white.png"
+  ],
+  "hellcat_gloves": [
+    "/images/sets/hellcat_gloves.png",
+    "/images/sets/hellcat_gloves_black.png",
+    "/images/sets/hellcat_gloves_red.png",
+    "/images/sets/hellcat_gloves_white.png"
+  ],
+  "hellcat_boots": [
+    "/images/sets/hellcat_boots.png",
+    "/images/sets/hellcat_boots_black.png",
+    "/images/sets/hellcat_boots_red.png",
+    "/images/sets/hellcat_boots_white.png"
+  ],
   "crystal_case_100": [
     "/images/case/case_black.png",
     "/images/case/case_blue.png",

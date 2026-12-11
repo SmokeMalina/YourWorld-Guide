@@ -197,29 +197,8 @@ body.site-glass.home-glass .scroll-top-btn:hover { border-color: #ffad6290; back
 }
 
 
-.new-year-banner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(72px, 17vw, 180px);
-  gap: clamp(8px, 3vw, 36px);
-  align-items: center;
-  margin: 0 0 18px;
-  padding: clamp(18px, 3vw, 36px);
-  border: 1px solid #8eaaa154;
-  border-radius: 12px;
-  background: linear-gradient(95deg, #101c1bf5, #122322cc 55%, #18201fb3),
-              url('/images/backgrounds/misty-castle.png') center 58% / cover;
-}
-.new-year-banner h2 {
-  margin: 0;
-  color: #fff3da;
-  font-size: clamp(23px, 3.2vw, 38px);
-  line-height: 1.15;
-}
-.new-year-banner p { margin: 10px 0 0; color: #d7e1d9; line-height: 1.5; }
-.new-year-banner .new-year-banner__dates { color: #ffd298; font-weight: 600; }
-.new-year-banner img { display: block; width: 100%; height: auto; }
-.new-year-banner, .launcher-teaser { color: var(--text); text-decoration: none; }
-.new-year-banner:hover, .launcher-teaser:hover { border-color: #e8ad68; text-decoration: none; }
+.launcher-teaser { color: var(--text); text-decoration: none; }
+.launcher-teaser:hover { border-color: #e8ad68; text-decoration: none; }
 .home-banner-action {
   display: inline-flex;
   align-items: center;
@@ -229,7 +208,7 @@ body.site-glass.home-glass .scroll-top-btn:hover { border-color: #ffad6290; back
   font-size: 15px;
   font-weight: 600;
 }
-.new-year-banner:hover .home-banner-action, .launcher-teaser:hover .home-banner-action {
+.launcher-teaser:hover .home-banner-action {
   text-decoration: underline;
   text-underline-offset: .2em;
 }

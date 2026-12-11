@@ -3,11 +3,13 @@
   if (!window.CRAFT_VARIANTS) return;
 
   const sliders = document.querySelectorAll(".variant-slider");
+  const followers = Array.from(document.querySelectorAll("img[data-variant-follow]"));
 
   sliders.forEach((img) => {
     const key = img.dataset.variant;
     const images = window.CRAFT_VARIANTS[key];
     if (!images || images.length < 2) return;
+    const linkedImages = followers.filter((follower) => follower.dataset.variantFollow === key);
 
     let idx = 0;
     let dots = [];
@@ -60,6 +62,10 @@
 
       setTimeout(() => {
         img.src = images[idx];
+        linkedImages.forEach((follower) => {
+          const source = window.CRAFT_VARIANTS[follower.dataset.variant]?.[idx];
+          if (source) follower.src = source;
+        });
         img.style.opacity = "1";
 
         // Активная точка

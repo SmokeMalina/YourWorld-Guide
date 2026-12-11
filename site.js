@@ -127,6 +127,10 @@
       crumbs.push({ title: "Подключение", href: "/connect/" }, { title: currentTitle });
     }
 
+    if (path === "/new-year/collection" || path === "/new-year/collection/index.html") {
+      crumbs.push({ title: "Новогодний ивент 2027", href: "/new-year/" }, { title: currentTitle });
+    }
+
     if (path.startsWith("/connect")) {
       if (isConnectIndex) {
         crumbs.push({ title: "Как зайти на сервер" });

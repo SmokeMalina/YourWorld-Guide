@@ -130,6 +130,40 @@ window.vehicleGuideData = {
     ],
     "jeep": [
       {
+        "id": "toyota_4runner_jeep",
+        "key": "toyota_4runner",
+        "title": "Toyota 4Runner",
+        "slots": "1000 слотов",
+        "speed": "250 км/ч",
+        "attachments": [
+          "Канистра",
+          "Оружие",
+          "Рюкзак",
+          "3 сундука",
+          "2 ящика",
+          "2 оружейных ящика",
+          "2 бочки"
+        ],
+        "search": "Тойота 4Раннер 4 Раннер 4 Runner джип пожертвование"
+      },
+      {
+        "id": "toyota_4runner_offroad_jeep",
+        "key": "toyota_4runner_offroad",
+        "title": "Toyota 4Runner Offroad",
+        "slots": "1000 слотов",
+        "speed": "250 км/ч",
+        "attachments": [
+          "Канистра",
+          "Оружие",
+          "Рюкзак",
+          "3 сундука",
+          "2 ящика",
+          "2 оружейных ящика",
+          "2 бочки"
+        ],
+        "search": "Тойота 4Раннер 4 Раннер 4 Runner Off Road оффроуд внедорожная версия джип пожертвование"
+      },
+      {
         "id": "bmw_x5_e53_jeep",
         "key": "bmw_x5_e53",
         "title": "BMW X5 E53",
@@ -1311,6 +1345,22 @@ window.vehicleGuideData = {
     ],
     "sedan_battlepass": [
       {
+        "id": "bmw_m2_g87_sedan_battlepass",
+        "key": "bmw_m2_g87",
+        "title": "BMW M2 G87",
+        "slots": "1000 слотов",
+        "speed": "250 км/ч",
+        "attachments": [
+          "Канистра",
+          "Оружие",
+          "Рюкзак",
+          "2 ящика",
+          "2 сундука",
+          "2 оружейных ящика"
+        ],
+        "search": "БМВ М2 G87 седан боевой пропуск"
+      },
+      {
         "id": "mercedes_sl63_sedan_battlepass",
         "key": "mercedes_sl63",
         "title": "Mercedes SL63 AMG",
@@ -1839,6 +1889,22 @@ window.vehicleGuideData = {
     ],
     "truck": [
       {
+        "id": "ural_63095_typhoon_u_truck",
+        "key": "ural_63095_typhoon_u",
+        "title": "Урал-63095 «Тайфун-У»",
+        "slots": "1000 слотов",
+        "speed": "195 км/ч",
+        "attachments": [
+          "Канистра",
+          "Оружие",
+          "Рюкзак",
+          "4 ящика",
+          "3 оружейных ящика",
+          "2 бочки"
+        ],
+        "search": "Урал 63095 Тайфун У Ural 63095 Typhoon U грузовые пожертвование"
+      },
+      {
         "id": "btr_truck",
         "key": "btr",
         "title": "BTR 82A",
@@ -2177,6 +2243,73 @@ window.vehicleGuideData = {
     ]
   },
   "vehicleLibrary": {
+    "toyota_4runner": [
+      "/images/vehicles/toyota_4runner_clean_black.png",
+      "/images/vehicles/toyota_4runner_clean_blue.png",
+      "/images/vehicles/toyota_4runner_clean_green.png",
+      "/images/vehicles/toyota_4runner_clean_grey.png",
+      "/images/vehicles/toyota_4runner_clean_red.png",
+      "/images/vehicles/toyota_4runner_clean_white.png",
+      "/images/vehicles/toyota_4runner_clean_tan.png",
+      "/images/vehicles/toyota_4runner_clean_camo1.png",
+      "/images/vehicles/toyota_4runner_clean_camo2.png",
+      "/images/vehicles/toyota_4runner_clean_camo3.png",
+      "/images/vehicles/toyota_4runner_dirt_black.png",
+      "/images/vehicles/toyota_4runner_dirt_blue.png",
+      "/images/vehicles/toyota_4runner_dirt_green.png",
+      "/images/vehicles/toyota_4runner_dirt_grey.png",
+      "/images/vehicles/toyota_4runner_dirt_red.png",
+      "/images/vehicles/toyota_4runner_dirt_white.png",
+      "/images/vehicles/toyota_4runner_dirt_beige.png",
+      "/images/vehicles/toyota_4runner_dirt_camo1.png",
+      "/images/vehicles/toyota_4runner_dirt_camo2.png",
+      "/images/vehicles/toyota_4runner_dirt_camo3.png"
+    ],
+    "toyota_4runner_offroad": [
+      "/images/vehicles/toyota_4runner_offroad_clean_black.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_blue.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_green.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_grey.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_red.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_white.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_beige.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_camo1.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_camo2.png",
+      "/images/vehicles/toyota_4runner_offroad_clean_camo3.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_black.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_blue.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_green.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_grey.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_red.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_white.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_beige.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_camo1.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_camo2.png",
+      "/images/vehicles/toyota_4runner_offroad_dirt_camo3.png"
+    ],
+    "ural_63095_typhoon_u": [
+      "/images/vehicles/ural_63095_typhoon_u_black.png",
+      "/images/vehicles/ural_63095_typhoon_u_green.png",
+      "/images/vehicles/ural_63095_typhoon_u_red.png",
+      "/images/vehicles/ural_63095_typhoon_u_tan.png",
+      "/images/vehicles/ural_63095_typhoon_u_white.png",
+      "/images/vehicles/ural_63095_typhoon_u_camo1.png",
+      "/images/vehicles/ural_63095_typhoon_u_camo2.png",
+      "/images/vehicles/ural_63095_typhoon_u_camo3.png"
+    ],
+    "bmw_m2_g87": [
+      "/images/vehicles/bmw_m2_g87_black.png",
+      "/images/vehicles/bmw_m2_g87_grey.png",
+      "/images/vehicles/bmw_m2_g87_red.png",
+      "/images/vehicles/bmw_m2_g87_white.png",
+      "/images/vehicles/bmw_m2_g87_yellow.png",
+      "/images/vehicles/bmw_m2_g87_camo1.png",
+      "/images/vehicles/bmw_m2_g87_camo2.png",
+      "/images/vehicles/bmw_m2_g87_ng1.png",
+      "/images/vehicles/bmw_m2_g87_ng2.png",
+      "/images/vehicles/bmw_m2_g87_ng3.png",
+      "/images/vehicles/bmw_m2_g87_ng4.png"
+    ],
     "atv": [
       "/images/vehicles/atv_black.png",
       "/images/vehicles/atv_blue.png",

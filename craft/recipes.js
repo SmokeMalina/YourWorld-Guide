@@ -38,6 +38,12 @@ window.RECIPES = [
   { title: "Фиолетовый ключ", path: "/craft/items/key_purple.html", icon: "/images/items/key_purple.png" },
   { title: "Красный ключ", path: "/craft/items/key_red.html", icon: "/images/items/key_red.png" },
   { title: "Желтый ключ", path: "/craft/items/key_yellow.html", icon: "/images/items/key_yellow.png" },
+  { title: "Улучшенный лом X5", path: "/craft/items/crowbar_x5.html", icon: "/images/items/crowbar_x5.png" },
+  { title: "Улучшенный лом X10", path: "/craft/items/crowbar_x10.html", icon: "/images/items/crowbar_x10.png" },
+  { title: "Улучшенный лом X20", path: "/craft/items/crowbar_x20.html", icon: "/images/items/crowbar_x20.png" },
+  { title: "Улучшенная отмычка X5", path: "/craft/items/lockpick_x5.html", icon: "/images/items/lockpick_x5.png" },
+  { title: "Улучшенная отмычка X10", path: "/craft/items/lockpick_x10.html", icon: "/images/items/lockpick_x10.png" },
+  { title: "Улучшенная отмычка X20", path: "/craft/items/lockpick_x20.html", icon: "/images/items/lockpick_x20.png" },
 
   // ===== Электроника =====
   { title: "Батарейка x10", path: "/craft/electronic/battery_x10.html", icon: "/images/items/battery_x10.png" },
@@ -191,6 +197,12 @@ window.RECIPES = [
   { title: "Матросский сундук 500", path: "/craft/crates/chest_500.html", icon: "/images/crates/chest_1.png" },
 
   // ===== Ножи =====
+  { title: "Улучшенная новогодняя катана (синяя)", path: "/craft/knife/new_year_katana_blue.html", icon: "/images/xmas/melee/ng_katana_1.png" },
+  { title: "Улучшенная новогодняя катана (красная)", path: "/craft/knife/new_year_katana_red.html", icon: "/images/xmas/melee/ng_katana_2.png" },
+  { title: "Улучшенный новогодний леденец (красный)", path: "/craft/knife/new_year_candy_red.html", icon: "/images/xmas/melee/ng_candy_1.png" },
+  { title: "Улучшенный новогодний леденец (жёлтый)", path: "/craft/knife/new_year_candy_yellow.html", icon: "/images/xmas/melee/ng_candy_2.png" },
+  { title: "Улучшенный новогодний леденец (синий)", path: "/craft/knife/new_year_candy_blue.html", icon: "/images/xmas/melee/ng_candy_3.png" },
+  { title: "Улучшенная новогодняя бита", path: "/craft/knife/new_year_bat.html", icon: "/images/xmas/melee/ng_baseballbait.png" },
   { title: "Нож Gerber", path: "/craft/knife/gerber.html", icon: "/images/melee/gerber_knife_2.png" },
   { title: "Тактический нож", path: "/craft/knife/tactical.html", icon: "/images/melee/tactical_knife_2.png" },
   { title: "Секира молния V2", path: "/craft/knife/sekira.html", icon: "/images/melee/stormbreaker_axe.png" },
@@ -199,6 +211,7 @@ window.RECIPES = [
   // ===== Сеты =====
   { title: "Кейс с сетом Calisto Undead V2", path: "/craft/sets/set_calisto.html", icon: "/images/sets/setbox_calisto.png" },
   { title: "Кейс с сетом Crusher V2", path: "/craft/sets/set_crusher.html", icon: "/images/sets/setbox_crusher.png" },
+  { title: "Кейс с сетом Hellcat", path: "/craft/sets/set_hellcat.html", icon: "/images/sets/setbox_hellcat.png" },
   { title: "Кейс с сетом Echo V2", path: "/craft/sets/set_echo.html", icon: "/images/sets/setbox_echo.png" },
   { title: "Кейс с сетом Fixer V2", path: "/craft/sets/set_fixer.html", icon: "/images/sets/setbox_fixer.png" },
   { title: "Кейс с сетом Ghost V2", path: "/craft/sets/set_ghost.html", icon: "/images/sets/setbox_ghost.png" },

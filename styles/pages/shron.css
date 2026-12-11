@@ -250,7 +250,6 @@
 .page-shron .shron-preview { padding: 16px; border: 0; background: transparent; box-shadow: none; }
 .page-shron .shron-preview img { max-height: 240px; }
 .page-shron .shron-interface a { border-radius: 10px; border-color: #ffffff25; background: #080808a0; }
-.page-shron .shron-interface img { max-height: 480px; object-fit: contain; }
 .page-shron .shron-grid, .page-shron .shron-levels { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
 .page-shron .shron-card img { height: 164px; aspect-ratio: auto; border-radius: 0; }
 .page-shron .shron-level-card h3 { font-size: 18px; font-weight: 500; }
