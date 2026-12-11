@@ -41,27 +41,18 @@
     </div>
   </header>
 <div class="home-search" id="site-search-slot"></div><nav class="glass-jump" aria-label="Разделы вики"><a href="#knowledge">Основные разделы</a><a href="#mechanics">Механики</a><a href="#resources">Хозяйство и добыча</a><a href="#collections">Коллекции</a></nav></div>
-  <template id="new-year-preview">
-    <a class="new-year-banner winter-hero winter-story-hero" href="/new-year/" aria-labelledby="new-year-title">
-      <img class="winter-hero__art" src="/images/xmas/new-year-2027-krampus.png" width="2172" height="724" alt="" fetchpriority="high">
-      <span class="winter-snow" aria-hidden="true"></span>
-      <div class="winter-hero__copy">
-        <h2 id="new-year-title">Новогодний ивент <span class="winter-year">2027</span></h2>
-        <p class="new-year-banner__dates"><time datetime="2026-12-11T00:00:00+03:00">11 декабря</time> — <time datetime="2027-01-25T00:00:00+03:00">25 января</time></p>
-        <p class="new-year-banner__countdown">45 дней</p>
-        <span class="home-banner-action">Подробнее об ивенте <span aria-hidden="true">→</span></span>
-      </div>
-    </a>
-  </template>
+  <a class="new-year-banner winter-hero winter-story-hero" href="/new-year/" aria-labelledby="new-year-title">
+    <img class="winter-hero__art" src="/images/xmas/new-year-2027-krampus.png" width="2172" height="724" alt="" fetchpriority="high">
+    <span class="winter-snow" aria-hidden="true"></span>
+    <div class="winter-hero__copy">
+      <h2 id="new-year-title">Новогодний ивент <span class="winter-year">2027</span></h2>
+      <p class="new-year-banner__dates"><time datetime="2026-12-11T00:00:00+03:00">11 декабря</time> — <time datetime="2027-01-25T00:00:00+03:00">25 января</time></p>
+      <p class="new-year-banner__countdown">45 дней</p>
+      <span class="home-banner-action">Подробнее об ивенте <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
   <script>
     if (["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)) {
-      const preview = document.getElementById("new-year-preview");
-      preview.replaceWith(preview.content);
-      document.addEventListener("DOMContentLoaded", () => {
-        const collection = document.getElementById("new-year-collection-preview");
-        collection.replaceWith(collection.content);
-      });
-
       const archive = "/local-preview/halloween.htm";
       fetch(archive, { method: "HEAD" }).then(response => {
         if (!response.ok) return;
@@ -235,9 +226,7 @@
       <a class="tile" href="vehicle-collector/index.html"><img loading="lazy" decoding="async" src="/images/vehicle_toy_collector/prev.png" alt="Автомобильный коллекционер"><span>Автомобильный коллекционер</span></a>
       <a class="tile" href="fish-collector/index.html"><img loading="lazy" decoding="async" src="/images/fish_card_collector/prev.png" alt="Рыболовный коллекционер"><span>Рыболовный коллекционер</span></a>
       <a class="tile" href="pokemon-collection/index.html"><img loading="lazy" decoding="async" src="/images/pokemon_card_collector/pokemon_lootbox.png" alt="Pokemon коллекционер"><span>Pokemon коллекционер</span></a>
-      <template id="new-year-collection-preview">
-        <a class="tile" href="/new-year/collection/"><img loading="lazy" decoding="async" src="/images/xmas/collection/ball_15.png" alt=""><span>Новогодняя коллекция</span></a>
-      </template>
+      <a class="tile" href="/new-year/collection/"><img loading="lazy" decoding="async" src="/images/xmas/collection/ball_15.png" alt=""><span>Новогодняя коллекция</span></a>
     </div>
   </section>
 
