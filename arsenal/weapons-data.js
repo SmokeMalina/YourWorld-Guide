@@ -2972,8 +2972,8 @@
             fireModes: "Полуавтомат",
             fireRate: "600",
             ammo: {
-              label: ".308 Phantom",
-              image: "/images/weapons/ammo/phantom_308.png" 
+              label: ".50 BMG Phantom",
+              image: "/images/weapons/ammo/phantom_50bmg.png"
             },
             magazine: "",
             magTypes: ["200", "400", "600"],
