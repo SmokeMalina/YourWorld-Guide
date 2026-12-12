@@ -2394,13 +2394,15 @@
               { label: "Броня", value: "1000" },
               { label: "Куртка", value: "1000" },
               { label: "Штаны", value: "1000" },
-              { label: "Ремень", value: "1000" }
+              { label: "Рюкзак", value: "1000" }
             ],
             attachments: [
               { name: "Нож", count: 1, image: "/images/sets/attach/knife.png" },
               { name: "Топорик", count: 1, image: "/images/sets/attach/hatchet.png" },
-              { name: "Оружие", count: 2, image: "/images/sets/attach/weapon.png" },
-              { name: "Магазин", count: 4, image: "/images/sets/attach/magazine.png" }
+              { name: "Дезинфектор", count: 2, image: "/images/sets/attach/desinfector.png" },
+              { name: "Клей", count: 4, image: "/images/sets/attach/bf_glue.png" },
+              { name: "Оружие", count: 10, image: "/images/sets/attach/weapon.png" },
+              { name: "Магазин", count: 14, image: "/images/sets/attach/magazine.png" }
             ],
             protection: [
               { label: "Защита от ударов", value: "85%" },
@@ -2417,7 +2419,7 @@
               { label: "Броня", value: "1000" },
               { label: "Куртка", value: "1000" },
               { label: "Штаны", value: "1000" },
-              { label: "Ремень", value: "1000" }
+              { label: "Рюкзак", value: "1000" }
             ],
             attachments: [
               { name: "Удочка", count: 1, image: "/images/sets/attach/rod.png" },
@@ -5422,7 +5424,7 @@
               </section>
               ${attachmentsSource.length ? `
               <section class="outfit-panel outfit-panel--wide">
-                <span class="outfit-panel__label">Attach-монты</span>
+                <span class="outfit-panel__label">Аттачменты</span>
                 <div class="outfit-attach-grid">${attachments}</div>
               </section>` : ""}
               ${protectionSource.length ? `
